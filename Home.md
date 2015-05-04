@@ -1,10 +1,9 @@
 ## 用户管理
-> UserManager
+`class:UserManager`
 ### 用户注册
-> method:userReg
-> params:userName(String);pwd(String)
-> return:ActionResEntity
-> 
+    method:userReg
+    params:userName(String);pwd(String)
+    return:ActionResEntity
 ***
 
 栗子：  
