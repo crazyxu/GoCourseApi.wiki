@@ -1,8 +1,8 @@
 ## 用户管理
 
 ### 用户注册
-params:userName(String);pwd(String)
-return:ActionResEntity
+`params:userName(String);pwd(String)
+return:ActionResEntity`
 
 栗子：
 
