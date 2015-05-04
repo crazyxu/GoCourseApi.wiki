@@ -6,7 +6,6 @@
 
     public class ActionResEntity {
     }
-
 ##使用目录
 [用户管理](https://github.com/crazyxu/GoCourseApi/wiki/%E7%94%A8%E6%88%B7%E7%AE%A1%E7%90%86)  
 [用户管理](https://github.com/crazyxu/GoCourseApi/wiki/%E7%94%A8%E6%88%B7%E7%AE%A1%E7%90%86)  
