@@ -3,7 +3,7 @@
 工程导入gocourseApi.jar，android 4.0+
 ##基本格式
 请求返回ActionResEntity对象  
-    public class ActionResEntity {  
+    public class ActionResEntity {
         //请求是否成功  
         private boolean resState;  
         //请求错误信息  
