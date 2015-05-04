@@ -12,5 +12,5 @@
     method:userLogin
     params:userName(String);pwd(String)
     return:ActionResEntity
-栗子:  
+栗子:
     ActionResEntity resEntity= new UserManager().userLogin("384454501@qq.com", "123456");
