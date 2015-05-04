@@ -2,6 +2,7 @@
 
 ### 用户注册
 `params:userName(String);pwd(String)`
+
 `return:ActionResEntity`
 
 栗子：
